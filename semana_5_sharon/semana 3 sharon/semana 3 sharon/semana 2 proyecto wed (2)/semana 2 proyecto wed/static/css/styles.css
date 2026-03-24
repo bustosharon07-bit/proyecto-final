@@ -1,0 +1,136 @@
+*{
+    margin:0; /* espacio externo */
+    padding:0;/* espacio interno */
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background: linear-gradient(135deg, rgb(160, 87, 243),rgba(162, 9, 182, 0.356));
+    color: rgba(255, 255, 255, 0.877);
+    line-height: 25px;
+    padding: 20px;
+}
+#contenedor{
+    max-width: 12000px;
+    margin: auto; /*centrar horizontal y vertical*/
+    background-color: rgba(187, 103, 236, 0.432);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 10px 30px white;
+}
+#cabecera{
+    background: linear-gradient(90deg, rgba(200, 139, 235, 0.863), rgba(255, 192, 203, 0.815) ) ;
+    color: whitesmoke;
+    padding: 30px;
+    border-radius: 10px;
+    text-shadow: 1px 1px 4px pink; /* nombre del texto*/
+    margin-bottom: 20px; /* margen abajo */
+}
+#cabecera h1 {
+    font-size: 33px;
+    margin-bottom: 10px;
+}
+#menu ul{
+    list-style: none; /*quitar viñetas*/
+    display: flex; /* despliegue con flotamientos */
+    justify-content: center;
+    background-color: rgba(255, 182, 219, 0.733);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+#menu ul li{
+    margin: 0;
+}
+
+#menu ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: azure;
+    text-decoration: none;
+    transition: background 0.3s; /*retrasar efecto over*/
+}
+
+#menu ul li a:hover{ /*efecto a pasar mouse sobre elemento*/
+    background-color: rgb(255, 182, 219);
+}
+
+/* div articulos */
+.articulo{
+    background-color: rgba(255, 182, 219, 0.733);
+    border-left: 6px solid rgba(187, 103, 236, 0.432);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.articulo:hover{
+    transform: scale(1.03);
+}
+
+.articulo h2{
+    color: rgba(255, 255, 255, 0.733);
+    margin-bottom: 15px;
+}
+.articulo img{
+    margin: 10px;
+    transition: transform 0.3s;
+}
+.articulo img:hover{
+    transform: scale(1.03);
+}
+ /* tabla de datos */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(255, 182, 219);
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 5px 3px rgb(226, 118, 136);
+}
+th,td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid;
+}
+th{
+    background-color: rgb(248, 192, 236);
+}
+/* sidebar */
+#sidebar{
+    margin-top: 30px;
+    padding: 20px;
+    background-color: rgb(8, 12, 12);
+    border-left: 5px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+#sidebar h2{
+    margin-bottom: 15px;
+    color: beige;
+}
+
+iframe{
+    width: 100%;
+    height: 300px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* pie de pagina */
+#pie{
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: rgba(238, 122, 253, 0.747);
+    border-radius: 10px;
+}
+marquee{
+    margin-bottom: 20px;
+    padding: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    box-shadow: inset 0 0 10px pink;
+}
